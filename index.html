@@ -5,61 +5,341 @@
   <meta charset="UTF-8">
   <meta name="viewport"
         content="width=device-width, initial-scale=1">
-  <title>My Portfolio</title>
+  <title>Deven Lathiya | Portfolio</title>
+
   <style>
+    * {
+      box-sizing: border-box;
+    }
+
     body {
+      margin: 0;
       font-family: Arial, sans-serif;
-      max-width: 750px;
-      margin: 60px auto;
-      padding: 20px;
+      background: #f8fafc;
+      color: #334155;
       line-height: 1.7;
-      color: #333;
     }
-    h1 { color: #222; }
+
+    header {
+      background: #172b45;
+      color: white;
+      padding: 25px 8%;
+    }
+
+    header h1 {
+      margin: 0 0 15px;
+      font-size: 25px;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      padding-bottom: 5px;
+      font-size: 15px;
+    }
+
+    nav a:hover, nav a.active {
+      color: #93c5fd;
+      border-bottom: 2px solid #93c5fd;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: auto;
+      padding: 60px 25px;
+      min-height: 75vh;
+    }
+
     h2 {
-      border-bottom: 1px solid #ddd;
-      padding-bottom: 8px;
+      color: #172b45;
+      font-size: 32px;
+      border-bottom: 2px solid #e2e8f0;
+      padding-bottom: 10px;
     }
-    a { color: #2563eb; }
+
+    h3 {
+      color: #172b45;
+    }
+
+    .tab {
+      display: none;
+    }
+
+    .tab.active {
+      display: block;
+    }
+
+    .hero {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 40px;
+      padding: 30px 0;
+    }
+
+    .hero-text {
+      flex: 1;
+      min-width: 250px;
+    }
+
+    .hero h1 {
+      font-size: 44px;
+      color: #172b45;
+      margin: 10px 0;
+    }
+
+    .subtitle {
+      color: #64748b;
+      font-size: 19px;
+    }
+
+    .profile-photo {
+      width: 200px;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 50%;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      margin: 20px 0;
+      border-radius: 8px;
+      border: 1px solid #e2e8f0;
+      border-left: 4px solid #172b45;
+    }
+
+    .button {
+      display: inline-block;
+      background: #172b45;
+      color: white;
+      padding: 10px 22px;
+      margin: 10px 0;
+      border-radius: 5px;
+      text-decoration: none;
+    }
+
+    .button:hover {
+      background: #315578;
+    }
+
+    a {
+      color: #2563eb;
+    }
+
+    footer {
+      background: #172b45;
+      color: #cbd5e1;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+    }
   </style>
 </head>
+
 <body>
 
+<header>
   <h1>Deven Lathiya</h1>
-  <p>Statistics & Data Science Major</p>
 
-  <p>
-    Email:
-    <a href="mailto:devenlathiya30@ucla.edu">
-      devenlathiya30@ucla.edu
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#education">Education</a>
+    <a href="#experience">Experience</a>
+    <a href="#resume">Resume</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+  <!-- HOME TAB -->
+
+  <section id="home" class="tab active">
+
+    <div class="hero">
+
+      <div class="hero-text">
+
+        <p>WELCOME TO MY PORTFOLIO</p>
+
+        <h1>Deven Lathiya</h1>
+
+        <p class="subtitle">
+          Statistics &amp; Data Science | UCLA
+        </p>
+
+        <p>
+          I am an undergraduate student at UCLA
+          majoring in Statistics and Data Science
+          on the pre-medical track. My interests
+          include healthcare, medical research,
+          and statistical analysis.
+        </p>
+
+      </div>
+
+      <img src="photo.jpg"
+           alt="Deven Lathiya"
+           class="profile-photo">
+
+    </div>
+
+  </section>
+
+
+  <!-- EDUCATION TAB -->
+
+  <section id="education" class="tab">
+
+    <h2>Education</h2>
+
+    <div class="card">
+
+      <h3>University of California, Los Angeles</h3>
+
+      <p>Statistics &amp; Data Science</p>
+
+      <p>Pre-Medical Track</p>
+
+    </div>
+
+  </section>
+
+
+  <!-- EXPERIENCE TAB -->
+
+  <section id="experience" class="tab">
+
+    <h2>Professional Experience</h2>
+
+    <div class="card">
+
+      <h3>Research Intern</h3>
+
+      <strong>Cedars-Sinai Medical Center</strong>
+
+      <p>
+        Contributed to translational research on
+        myocardial infarction and cardiac regeneration
+        through literature reviews, observation and
+        documentation of surgical procedures, and
+        analysis of MRI and PET imaging data to
+        evaluate post-infarction cardiac recovery.
+      </p>
+
+    </div>
+
+    <div class="card">
+
+      <h3>Emergency Medical Technician</h3>
+
+      <p>
+        Provide patient care and medical transportation
+        throughout the Los Angeles area while working
+        alongside healthcare professionals.
+      </p>
+
+    </div>
+
+  </section>
+
+
+  <!-- RESUME TAB -->
+
+  <section id="resume" class="tab">
+
+    <h2>Resume</h2>
+
+    <p>Please click below to view my resume.</p>
+
+    <a class="button"
+       href="resume.pdf"
+       target="_blank"
+       rel="noopener noreferrer">
+      View Resume
     </a>
-  </p>
 
-  <p>
-  <a href="https://www.linkedin.com/in/deven-lathiya">LinkedIn</a>
-  </p>
+  </section>
 
-  <h2>About Me</h2>
-  <p>
-    I am an undergraduate student at UCLA majoring in statistics & data science on the pre-medical track.   
-  </p>
 
-  <h2>Education</h2>
-  <p>
-    University of California, Los Angeles
-    Statistics & Data Science
-  </p>
+  <!-- CONTACT TAB -->
 
-  <h2>Experience & Projects</h2>
-  <h3>Research Intern at Cedars-Sinai Medical Center</h3>
-  <p>
-    Contributed to translational research on myocardial infarction and cardiac regeneration through literature reviews, observation and documentation of surgical procedures, and analysis of MRI and PET imaging data to evaluate post-infarction cardiac recovery. 
-  </p>
+  <section id="contact" class="tab">
 
-  <h2>Resume</h2>
-  <p>
-    <a href="resume.pdf">View My Resume</a>
-  </p>
+    <h2>Contact</h2>
+
+    <div class="card">
+
+      <p>
+        Feel free to contact me regarding research,
+        professional opportunities, or collaborations.
+      </p>
+
+      <p>
+        <strong>Email:</strong>
+        <a href="mailto:devenlathiya30@ucla.edu">
+          devenlathiya30@ucla.edu
+        </a>
+      </p>
+
+      <p>
+        <strong>LinkedIn:</strong>
+        <a href="https://www.linkedin.com/in/deven-lathiya/"
+           target="_blank"
+           rel="noopener noreferrer">
+          View LinkedIn Profile
+        </a>
+      </p>
+
+    </div>
+
+  </section>
+
+</main>
+
+<footer>
+  Deven Lathiya | Personal Portfolio
+</footer>
+
+<script>
+  function showTab() {
+
+    const requested = window.location.hash.slice(1);
+
+    const validTabs = [
+      "home",
+      "education",
+      "experience",
+      "resume",
+      "contact"
+    ];
+
+    const tab = validTabs.includes(requested)
+      ? requested : "home";
+
+    document.querySelectorAll(".tab").forEach(section => {
+      section.classList.toggle("active", section.id === tab);
+    });
+
+    document.querySelectorAll("nav a").forEach(link => {
+      link.classList.toggle(
+        "active",
+        link.getAttribute("href") === "#" + tab
+      );
+    });
+
+  }
+
+  window.addEventListener("hashchange", showTab);
+  showTab();
+</script>
 
 </body>
 </html>
